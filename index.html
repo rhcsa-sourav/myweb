@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f7dbe5"><title>A Little Surprise for My Love</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Great+Vibes&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="ambient" aria-hidden="true"></div>
+<header class="top"><span class="tiny-heart">♥</span><span>A LITTLE SURPRISE FOR YOU</span><span class="tiny-heart">♥</span></header>
+<main>
+<section class="hero page-section" id="home">
+  <div class="eyebrow">MADE WITH LOVE, JUST FOR YOU</div>
+  <div class="glow-heart" aria-hidden="true">♥</div>
+  <p class="script intro">To my favourite person</p>
+  <h1>My Love<span class="pink">,</span></h1>
+  <p class="lead">I made a little corner of the internet<br>to remind you how special you are to me.</p>
+  <button class="primary" id="begin">Open your surprise <span>♡</span></button>
+  <p class="micro">A tiny journey, with a whole lot of love.</p>
+  <div class="scroll-cue">SCROLL TO EXPLORE <span>↓</span></div>
+</section>
+<section class="page-section bloom-section" id="bloom">
+  <div class="section-tag">01 · A LITTLE MAGIC</div>
+  <h2>My world is brighter<br><em>because of you.</em></h2>
+  <div class="tree-scene"><div class="tree-trunk"></div><div class="branch b1"></div><div class="branch b2"></div><div class="branch b3"></div><div class="blossoms" id="blossoms"></div><div class="ground"></div></div>
+  <p class="soft-copy">If I could give you one thing, it would be the ability to see yourself through my eyes.</p>
+</section>
+<section class="page-section gallery-section" id="memories">
+  <div class="section-tag">02 · OUR LITTLE UNIVERSE</div>
+  <h2>Moments I'd <em>keep forever</em></h2>
+  <p class="soft-copy">Add your favourite photos together. These memories deserve a place here.</p>
+  <label class="upload-button" for="photoUpload">＋ Add our photos</label><input id="photoUpload" type="file" accept="image/*" multiple hidden>
+  <div class="gallery" id="gallery">
+    <div class="photo-placeholder"><span>♡</span><b>Our first memory</b><small>Your photo goes here</small></div>
+    <div class="photo-placeholder"><span>✿</span><b>That happy day</b><small>Add a favourite picture</small></div>
+    <div class="photo-placeholder"><span>☼</span><b>My favourite smile</b><small>Make this space yours</small></div>
+  </div>
+  <p class="hint">Photos you select appear here on this device. To include them permanently, place them in the <b>assets</b> folder and update the page before sharing.</p>
+</section>
+<section class="page-section gift-section" id="gift">
+  <div class="section-tag">03 · JUST FOR YOU</div>
+  <h2>A gift from <em>my heart</em></h2>
+  <p class="soft-copy">Tap the little box. There's something waiting inside.</p>
+  <button class="gift-box" id="giftBox" aria-label="Open the gift"><span class="box-lid"></span><span class="box-body">♡</span><span class="box-ribbon"></span></button>
+  <div class="gift-message" id="giftMessage" hidden>
+    <div class="gift-emoji">💗</div><h3>My favourite gift is you.</h3>
+    <p>Not a day goes by that I'm not grateful our paths crossed. You make ordinary moments feel beautiful.</p>
+  </div>
+</section>
+<section class="page-section letter-section" id="letter">
+  <div class="section-tag">04 · A LETTER FOR YOU</div>
+  <div class="letter-card">
+    <div class="letter-flower">✿</div>
+    <p class="script">My dearest My Love,</p>
+    <p>Some people make life feel a little softer, a little brighter, and a lot more meaningful. You are that person for me.</p>
+    <p>Thank you for your smile, your kindness, and all the little things that make you who you are. I may not always find the perfect words, but I hope you never doubt how much you mean to me.</p>
+    <p>Here's to more laughter, more memories, silly moments, and beautiful days together. If I had to choose again, I'd still choose you.</p>
+    <p class="script signoff">With all my love,<br>Sourav ♥</p>
+  </div>
+</section>
+<section class="page-section voice-section" id="voice">
+  <div class="section-tag">05 · HEAR IT FROM ME</div>
+  <h2>A little message, <em>in my voice</em></h2>
+  <p class="soft-copy">Record or choose a voice note to make this surprise even more personal.</p>
+  <div class="voice-card"><div class="sound-icon">♫</div><p id="voiceStatus">Your personal voice note will live here.</p>
+  <div class="voice-actions"><button class="secondary" id="recordBtn">● Record voice note</button><label class="upload-button small" for="voiceUpload">Upload audio</label><input id="voiceUpload" type="file" accept="audio/*" hidden></div>
+  <audio id="voicePlayer" controls hidden></audio></div>
+</section>
+<section class="page-section quiz-section" id="quiz">
+  <div class="section-tag">06 · ONE TINY QUESTION</div>
+  <h2>How well do you know <em>my heart?</em></h2>
+  <div class="quiz-card"><p class="quiz-question">What's my favourite thing about you?</p><div class="answers">
+    <button class="answer">Your beautiful smile</button><button class="answer">Your kind heart</button><button class="answer">The way you make me feel at home</button>
+  </div><p class="quiz-result" id="quizResult" aria-live="polite"></p></div>
+</section>
+<section class="final page-section">
+  <div class="final-heart">♥</div><p class="script">Always and forever</p><h2>You're my favourite<br><em>hello and goodbye.</em></h2>
+  <p class="lead">I love you, My Love.</p><div class="from">Yours, Sourav</div>
+  <button class="music-toggle" id="musicToggle">♫ Play romantic music</button>
+  <p class="micro">Made with love, just for you · Sourav</p>
+</section>
+</main>
+<footer>♥ &nbsp; A little love note from Sourav &nbsp; ♥</footer>
+<script src="script.js"></script>
+</body></html>
